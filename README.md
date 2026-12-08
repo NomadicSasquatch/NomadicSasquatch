@@ -19,7 +19,7 @@ Expand for more information
 </details>
 <details>
   <summary>
-    <strong>🧮 Tiny Automatic Differentiation && Tensor Engine From Scratch (C) -- Work In Progress</a></strong>
+    <strong>🧮 <a href="https://github.com/NomadicSasquatch/Tiny_Auto_Differentiation-Tensor_Engine"> Tiny Automatic Differentiation && Tensor Engine From Scratch (C)</a></strong>
   </summary>
   <ul>
     <li> Reverse-mode automatic differentiation system from scratch, enabling efficient backpropagation through arbitrary computation graphs </li>
